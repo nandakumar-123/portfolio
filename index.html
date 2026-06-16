@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nandakumar A - AI Engineer, Generative AI Developer, and Full Stack Developer Portfolio">
+    <title>Nandakumar A | AI Engineer & Full Stack Developer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#home" class="logo"><img src="assets/logo.png" alt="Nandakumar AI Logo" class="nav-logo-img"></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <div class="hero-text">
+                <p class="greeting">Hi there, I'm</p>
+                <h1 class="name">Nandakumar A</h1>
+                <h2 class="dynamic-title"><span class="typewriter"></span><span class="cursor">|</span></h2>
+                <p class="summary">
+                    Final-year B.Tech IT student with a strong passion for Artificial Intelligence, Generative AI, and Full-Stack Development. I build intelligent systems that solve real-world problems.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fa-solid fa-paper-plane"></i> Contact Me
+                    </a>
+                    <a href="#projects" class="btn btn-outline">
+                        <i class="fa-solid fa-code"></i> View Projects
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/nandakumar-123" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/nandakumar-ai17/" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/919042957494" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:nandakumaranandrajan@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="glowing-ring"></div>
+                <div class="glowing-ring ring-2"></div>
+                <div class="profile-image">
+                    <img src="assets/profile.png" alt="Nandakumar A - Profile">
+                </div>
+                <div class="floating-icons">
+                    <i class="fa-brands fa-python icon-py float-1"></i>
+                    <i class="fa-brands fa-react icon-react float-2"></i>
+                    <i class="fa-solid fa-brain icon-ai float-3"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-title reveal">
+            <h2><span class="glow-text">01.</span> About Me</h2>
+            <div class="line"></div>
+        </div>
+        <div class="about-content reveal">
+            <div class="about-text glass-card">
+                <p>
+                    I am a final-year B.Tech Information Technology student with a strong passion for Artificial Intelligence, Generative AI, Machine Learning, and Full-Stack Development. I enjoy transforming innovative ideas into practical solutions by building intelligent applications and scalable web platforms that solve real-world problems.
+                </p>
+                <p>
+                    My expertise spans AI-powered application development, Retrieval-Augmented Generation (RAG) systems, AI agents, machine learning models, and modern web technologies. I have hands-on experience with Python, FastAPI, React.js, Next.js, LangChain, LangGraph, CrewAI, PostgreSQL, and Docker, enabling me to develop end-to-end solutions from backend architecture to intuitive user interfaces.
+                </p>
+                <p>
+                    Throughout my academic journey, I have built projects such as an AI Website Generator, an AI Data Analyzer, and a Machine Learning-Based Network Intrusion Detection System, gaining practical experience in integrating AI models with real-world applications. I am particularly interested in Generative AI, Large Language Models (LLMs), AI Agents, and intelligent automation systems.
+                </p>
+                <p>
+                    I enjoy learning emerging technologies, solving complex problems, and continuously improving my technical skills. My goal is to contribute to innovative teams where I can leverage AI and software engineering to create impactful products that enhance user experiences and drive technological advancement.
+                </p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card glass-card hover-tilt">
+                    <i class="fa-solid fa-code-commit stat-icon"></i>
+                    <h3 class="counter" data-target="200">0</h3>
+                    <p>Coding Problems Solved</p>
+                </div>
+                <div class="stat-card glass-card hover-tilt">
+                    <i class="fa-solid fa-layer-group stat-icon"></i>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Projects Built</p>
+                </div>
+                <div class="stat-card glass-card hover-tilt">
+                    <i class="fa-solid fa-microchip stat-icon"></i>
+                    <h3 class="counter" data-target="20">0</h3>
+                    <p>Technologies Mastered</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="section-title reveal">
+            <h2><span class="glow-text">02.</span> My Arsenal</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="skills-container reveal">
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-robot"></i> AI & Generative AI</h3>
+                <div class="skill-tags">
+                    <span>Machine Learning</span>
+                    <span>LangChain</span>
+                    <span>LangGraph</span>
+                    <span>CrewAI</span>
+                    <span>RAG</span>
+                    <span>Prompt Engineering</span>
+                    <span>AI Agents</span>
+                    <span>LLMs</span>
+                </div>
+            </div>
+
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-terminal"></i> Programming</h3>
+                <div class="skill-bars">
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-line"><span data-width="95%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>JavaScript / TypeScript</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-line"><span data-width="85%"></span></div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-line"><span data-width="90%"></span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-code"></i> Frontend & Backend</h3>
+                <div class="skill-tags">
+                    <span>React.js</span>
+                    <span>Next.js</span>
+                    <span>HTML/CSS</span>
+                    <span>FastAPI</span>
+                    <span>REST APIs</span>
+                </div>
+            </div>
+
+            <div class="skill-category glass-card">
+                <h3><i class="fa-solid fa-database"></i> Databases & Tools</h3>
+                <div class="skill-tags">
+                    <span>PostgreSQL</span>
+                    <span>SQLite</span>
+                    <span>ChromaDB</span>
+                    <span>Git / GitHub</span>
+                    <span>Docker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-title reveal">
+            <h2><span class="glow-text">03.</span> Featured Work</h2>
+            <div class="line"></div>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card glass-card hover-tilt reveal">
+                <div class="project-img ai-gen">
+                    <div class="img-overlay">
+                        <a href="https://github.com/nandakumar-123/full-stack-AI-Website-Generator-Website" target="_blank" class="github-btn"><i class="fa-brands fa-github"></i> View Source</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>AI Website Generator</h3>
+                    <p>Built an AI-powered platform that generates websites from natural language prompts. Implemented secure authentication, database-backed project storage, and real-time editing.</p>
+                    <div class="tech-stack">
+                        <span>Next.js</span>
+                        <span>React</span>
+                        <span>PostgreSQL</span>
+                        <span>Groq API</span>
+                        <span>Clerk</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card glass-card hover-tilt reveal" style="transition-delay: 100ms;">
+                <div class="project-img data-analyzer">
+                    <div class="img-overlay">
+                        <a href="https://github.com/nandakumar-123/AI-Data-Analyser" target="_blank" class="github-btn"><i class="fa-brands fa-github"></i> View Source</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>AI Data Analyzer</h3>
+                    <p>An AI application for analyzing datasets and generating insights through natural language interactions. Features file processing, data visualization, and storage.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>LangChain</span>
+                        <span>Pandas</span>
+                        <span>Plotly</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card glass-card hover-tilt reveal" style="transition-delay: 200ms;">
+                <div class="project-img ids-network">
+                    <div class="img-overlay">
+                        <a href="https://github.com/nandakumar-123/Machine-Learning-Based-Network-Intrusion-Detection-System" target="_blank" class="github-btn"><i class="fa-brands fa-github"></i> View Source</a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>ML Network Intrusion Detection</h3>
+                    <p>Built a machine learning model to identify suspicious network activities and potential security threats. Processes high-volume network traffic data effectively.</p>
+                    <div class="tech-stack">
+                        <span>Scikit-learn</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                        <span>Machine Learning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Education -->
+    <section class="achievements-education">
+        <div class="dual-container">
+            
+            <div class="achievements-section reveal">
+                <div class="section-title">
+                    <h2><span class="glow-text">04.</span> Achievements</h2>
+                </div>
+                <ul class="achievement-list glass-card">
+                    <li>
+                        <i class="fa-solid fa-trophy highlight-icon"></i>
+                        <p>Built and deployed multiple AI-powered applications using LangChain, LangGraph, CrewAI, and RAG architectures.</p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-server highlight-icon"></i>
+                        <p>Developed full-stack web applications using React.js, Next.js, FastAPI, PostgreSQL, and Docker.</p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-graduation-cap highlight-icon"></i>
+                        <p>Completed industry-focused projects in Machine Learning, Generative AI, and Full-Stack Development.</p>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-laptop-code highlight-icon"></i>
+                        <p>Solved <strong>200+</strong> coding problems on competitive coding platforms.</p>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="education-section reveal">
+                <div class="section-title">
+                    <h2><span class="glow-text">05.</span> Education</h2>
+                </div>
+                <div class="timeline glass-card">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>B.Tech Information Technology</h4>
+                            <h5>Rajalakshmi Engineering College</h5>
+                            <p class="location"><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu</p>
+                            <span class="badge">Final Year</span>
+                        </div>
+                    </div>
+                    
+                    <div class="languages-box mt-4">
+                        <h4>Languages</h4>
+                        <div class="skill-tags">
+                            <span>Tamil (Native)</span>
+                            <span>English (Fluent)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-title reveal">
+            <h2><span class="glow-text">06.</span> Get In Touch</h2>
+            <div class="line"></div>
+        </div>
+        <p class="contact-subtitle reveal">Let's Build Something Amazing Together</p>
+        
+        <div class="contact-container reveal">
+            <div class="contact-info glass-card">
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+91 9042957494</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>nandakumaranandrajan@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/919042957494" target="_blank">Message Me</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="contact-form" class="glass-card">
+                <div class="form-group">
+                    <input type="text" id="name" required placeholder=" ">
+                    <label for="name">Your Name</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required placeholder=" ">
+                    <label for="email">Your Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" required placeholder=" " rows="5"></textarea>
+                    <label for="message">Your Message</label>
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn">
+                    <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                </button>
+                <div id="form-status" class="form-status"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>Nandakumar A</h3>
+            <p class="footer-titles">AI Engineer | Generative AI Developer | Full Stack Developer</p>
+            <div class="footer-socials">
+                <a href="https://github.com/nandakumar-123" target="_blank"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/nandakumar-ai17/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:nandakumaranandrajan@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://wa.me/919042957494" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <p class="copyright">Designed & Built by Nandakumar A &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
